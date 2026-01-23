@@ -41,7 +41,7 @@ entity tt_um_vhdl_ALU_top is
     );
 end tt_um_vhdl_ALU_top;
 
-architecture Behavioral of tt_um_vhdl_ALU_top is
+architecture rtl of tt_um_vhdl_ALU_top is
 
         component alu_6bit is
         Port (
@@ -102,4 +102,4 @@ begin
     uio_oe  <= (others => '0');
 
     -- 'ena' is unused by design
-end Behavioral;
+end rtl;
