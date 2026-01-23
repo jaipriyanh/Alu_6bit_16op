@@ -37,7 +37,7 @@ pinout:
   ui[7]: "OP0 (opcode[0])"
 
   # Outputs
-  uo[0]: "OVF (signed overflow flag)"
+  uo[0]: "OVF (signed overflow flag )"
   uo[1]: "ZERO (result==0)"
   uo[2]: "RES0 (result[0])"
   uo[3]: "RES1 (result[1])"
